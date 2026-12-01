@@ -26,11 +26,11 @@ tech-deep-dive-challenge/
 ### 1. Clone directly into Global Antigravity Skills directory
 **Windows (PowerShell):**
 ```powershell
-git clone <YOUR_REPO_URL> "$env:USERPROFILE\.gemini\config\skills\tech-deep-dive-challenge"
+git clone https://github.com/TienDatCactus/tech-deep-dive-challenge.git "$env:USERPROFILE\.gemini\config\skills\tech-deep-dive-challenge"
 ```
 **macOS / Linux:**
 ```bash
-git clone <YOUR_REPO_URL> "$HOME/.gemini/config/skills/tech-deep-dive-challenge"
+git clone https://github.com/TienDatCactus/tech-deep-dive-challenge.git "$HOME/.gemini/config/skills/tech-deep-dive-challenge"
 ```
 
 ### 2. Enable the Daily Auto-Sync Schedule
